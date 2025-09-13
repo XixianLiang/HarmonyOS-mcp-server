@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/xixianliang-harmonyos-mcp-server-badge.png)](https://mseep.ai/app/xixianliang-harmonyos-mcp-server)
+
 <div align="center">
 <h1>HarmonyOS MCP Server</h1>
 
