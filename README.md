@@ -17,6 +17,10 @@ This is a MCP server for manipulating harmonyOS Device.
 https://github.com/user-attachments/assets/7af7f5af-e8c6-4845-8d92-cd0ab30bfe17
 
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/xixianliang-harmonyos-mcp-server).
+
 ## Quick Start
 
 ### Installation
