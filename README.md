@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <h1>HarmonyOS MCP Server</h1>
 
@@ -34,6 +36,8 @@ cd HarmonyOS-mcp-server
 uv python install 3.13
 uv sync
 ```
+
+Make sure the `hdc` command-line tool is installed and the HarmonyOS device is connected.
 
 ### Usage
 
